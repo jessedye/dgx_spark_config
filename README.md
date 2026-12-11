@@ -615,6 +615,12 @@ Observed improvement: ~50% higher sustained FP16 TFLOPs after rebuilding with Bl
 
 ---
 
+## Qwen4-35B-A3B Inference Stack Benchmarks on GB10 (2026-12-11)
+
+Measured six Qwen4-35B-A3B serving stacks on DGX Spark GB10 (SM 12.1, DGX OS 7.6, CUDA 13.0) across 1M context retrieval, LiveCodeBench v6 Hard-12, and multi-file SWE coding harnesses. Native Blackwell **Basalt v0.7.3 (`MXFP8` + DFlash2 + `3×1M` NVFP4 KV)** achieved **102.4 tok/s** decode (2.0× faster than `vLLM nightly` FP8), **22s** startup, verified **1M retrieval in 450.5s**, and **100% SWE accuracy** (outperforming `NVFP4` on multi-file SWE intelligence). See [`docs/qwen4-gb10-inference-engines.md`](docs/qwen4-gb10-inference-engines.md).
+
+---
+
 ## Co-Authors
 
 - **Luc Bocahut** - luc@xrpl-commons.org
