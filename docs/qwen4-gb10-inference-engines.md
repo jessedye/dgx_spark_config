@@ -23,7 +23,7 @@ Empirical comparison of six Qwen4-35B-A3B serving configurations on NVIDIA GB10 
    ```bash
    ~/basalt-v0.7.3/bin/basalt serve Qwen4-35B-A3B-MXFP8.basalt \
      --alias qwen4-35b-a3b --max-running 3 --max-context 1048576 \
-     --kv nvfp4 --vision dynamic --reasoning-effort high --answer-room 4096 --stall-seconds 600
+     --kv nvfp4 --vision dynamic --reasoning-effort high --answer-room auto --stall-seconds 600
    ```
 
 Full evaluation, harness telemetry, and systemd units live in [`jessedye/dgx-spark-setup`](https://github.com/jessedye/dgx-spark-setup/blob/main/docs/qwen4-35b-a3b-evaluation-20261211.md).
